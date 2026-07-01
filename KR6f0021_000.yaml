@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0021/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說須賴經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0329.xml
+    old_id: T12n0329
+hash: sha256:bdad5bd189ae5d63fb900cb29053d4ebe0d6d6ce04f58f9ea1e59f3bbc685aea

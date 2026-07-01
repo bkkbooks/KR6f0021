@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6f0021/v1
+canonical_location: https://kanripo.org/bkk/KR6f0021/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說須賴經
+  identifiers:
+    alt_id:
+    - T12n0329
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0329.xml
+    old_id: T12n0329
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0021_000.yaml, hash: 'sha256:bdad5bd189ae5d63fb900cb29053d4ebe0d6d6ce04f58f9ea1e59f3bbc685aea'}
+  - {seq: 1, filename: KR6f0021_001.yaml, hash: 'sha256:e63e0fd7ab63dd602619c61d2e12261a02e9df60d804e978fa1b154019d94616'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0021_001.markers.yaml, hash: 'sha256:913004491ada90a6679249bcab2582e8e11fa1093d1dd4653847801b9538a0f3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0021_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8431
+  label: 佛說須賴經
+  type: juan
+  level: 1
+hash: sha256:e0179421fe1f75ada80a0cb97611a85f5d251f28ce84adae0b2d060f61cae70a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
