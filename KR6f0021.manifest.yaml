@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0021_000.yaml, hash: 'sha256:bdad5bd189ae5d63fb900cb29053d4ebe0d6d6ce04f58f9ea1e59f3bbc685aea'}
-  - {seq: 1, filename: KR6f0021_001.yaml, hash: 'sha256:e63e0fd7ab63dd602619c61d2e12261a02e9df60d804e978fa1b154019d94616'}
+  - {seq: 1, filename: KR6f0021_001.yaml, hash: 'sha256:be06ddb5b55d397d65810e2a9bd67549c94c03712d88bd7e1f1beec9df8eefd2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6f0021_001.markers.yaml, hash: 'sha256:913004491ada90a6679249bcab2582e8e11fa1093d1dd4653847801b9538a0f3'}
+  - {seq: 0, role: markers, filename: assets/KR6f0021_000.markers.yaml, hash: 'sha256:789ad2925361b84422b2d79df76c807f057e54e21e2751f3632d63edbc5980b4'}
+  - {seq: 1, role: markers, filename: assets/KR6f0021_001.markers.yaml, hash: 'sha256:58336ee3c68ad397b943b6d7af5c594b73ef0f0880791db8d339ef05cd51c9e9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說須賴經
   type: juan
   level: 1
-hash: sha256:e0179421fe1f75ada80a0cb97611a85f5d251f28ce84adae0b2d060f61cae70a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:bca3ccf5c17b9a6a0421e0edbccbebaeebf8683a3469641c8916a4f2456ff83a
